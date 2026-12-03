@@ -14,6 +14,7 @@ Here are my repos - enjoy!
 - **[compliance_poc](https://github.com/dullroar/compliance_poc)** — Sequential fan-out orchestrator for seven Farm Credit ACA compliance agents. Supports Anthropic, OpenAI and local Ollama models. Each agent is backed by a spec-derived system prompt.
 - **[debullshitifier](https://github.com/dullroar/debullshitifier)** — The one AI tool you need - "What does this mean to ME? No, really?"
 - **[deterministic-controls](https://github.com/dullroar/deterministic-controls)** — Deterministic controls for AI-assisted repositories
+- **[dream](https://github.com/dullroar/dream)** — Repository-scoped memory maintenance for coding agents: a Python CLI and two thin skills (/dream via Batch API, /dream-now immediate). VACUUM ANALYZE for agent memory.
 - **[duckdb-fs](https://github.com/dullroar/duckdb-fs)** — A FUSE file system that can read and filter attributes in CSVs and present them as directories. Inspired by lmdb-fs.
 - **[dullroar](https://github.com/dullroar/dullroar)** — My auto-generated GitHub profile front page. You're soaking in it.
 - **[ffmpeg_mcp](https://github.com/dullroar/ffmpeg_mcp)** — This MCP server acts as a command gateway for LLMs and a local FFmpeg install for mass conversions of audio and video file formats.
