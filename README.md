@@ -17,6 +17,7 @@ Here are my repos - enjoy!
 - **[dream](https://github.com/dullroar/dream)** — Keep coding-agent memory useful with repository-scoped reviews and evidence-backed cleanup proposals.
 - **[duckdb-fs](https://github.com/dullroar/duckdb-fs)** — Turn File | Open into a data discovery interface, with queryable folders that work in existing applications and scripts.
 - **[dullroar](https://github.com/dullroar/dullroar)** — My auto-generated GitHub profile, showcasing books, projects, and experiments.
+- **[dullroar_invoicing](https://github.com/dullroar/dullroar_invoicing)** — Local invoicing app with CSV and YAML data, DuckDB queries, PDF invoices, a CLI and a Tkinter GUI.
 - **[ffmpeg_mcp](https://github.com/dullroar/ffmpeg_mcp)** — This MCP server acts as a command gateway for LLMs and a local FFmpeg install for mass conversions of audio and video file formats.
 - **[fuzzy](https://github.com/dullroar/fuzzy)** — Source code repo for "Fuzzy Data Matching With SQL" book.
 - **[fuzzy-examples](https://github.com/dullroar/fuzzy-examples)** — Some of the examples out of the "Fuzzy Data Matching with SQL" book from O'Reilly Media.
