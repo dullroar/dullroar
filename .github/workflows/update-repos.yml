@@ -14,6 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Run plan preflight
+        run: python3 scripts/plan_preflight.py --all
+
       - name: Fetch public repos and rewrite README section
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
