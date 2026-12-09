@@ -1,0 +1,9 @@
+{
+  "base_sha": "065fd8829deede3c4eb3dbfa61cfdf3c0734e70d",
+  "checker_before": null,
+  "pin": "11adb408ed5b43cc79aca476c6a4cdb1eac663c9",
+  "project_check": "none",
+  "workflows": [
+    ".github/workflows/update-repos.yml"
+  ]
+}
