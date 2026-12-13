@@ -11,7 +11,7 @@ Here are my repos - enjoy!
 <!-- REPOS:START -->
 - **[agent-context](https://github.com/dullroar/agent-context)** — Lightweight agent-context sharing framework.
 - **[aprende-a-programar-como-un-bicho-raro](https://github.com/dullroar/aprende-a-programar-como-un-bicho-raro)** — ¡Aprende a programar como un bicho raro!
-- **[compliance_poc](https://github.com/dullroar/compliance_poc)** — A Farm Credit ACA compliance prototype pairing deterministic rule checks with AI explanations and cross-regime auditing.
+- **[compliance_poc](https://github.com/dullroar/compliance_poc)** — Fan-out orchestrator for 18 Farm Credit ACA compliance regime agents plus a cross-regime auditor. Supports Anthropic, OpenAI and local Ollama models. Each agent is backed by a spec-derived system prompt.
 - **[debullshitifier](https://github.com/dullroar/debullshitifier)** — A reusable AI prompt that cuts through institutional jargon to reveal concrete actions, evidence gaps, and tradeoffs.
 - **[deterministic-controls](https://github.com/dullroar/deterministic-controls)** — Deterministic controls for AI-assisted repositories
 - **[dream](https://github.com/dullroar/dream)** — Keep coding-agent memory useful with repository-scoped reviews and evidence-backed cleanup proposals.
@@ -32,6 +32,8 @@ Here are my repos - enjoy!
 - **[passphrase-deck](https://github.com/dullroar/passphrase-deck)** — Auditable passphrase generator for desktop and phone
 - **[posh-flasher](https://github.com/dullroar/posh-flasher)** — An inspectable Powershell script to flash bootable ISO images to USB drives
 - **[ralph-looper](https://github.com/dullroar/ralph-looper)** — Restartable, cross-agent, worktree-parallel plan runner (Ralph loop) for repos that follow repo-template
+- **[rdd-foundation](https://github.com/dullroar/rdd-foundation)** — Versioned regulatory sources and lender decisions for the Farm Credit RDD suite
+- **[rdd-playbook](https://github.com/dullroar/rdd-playbook)** — A playbook for regulation-driven development (RDD) in regulated lending: how to start from scratch, what it proves, and what it does not.
 - **[reg-driven-los-poc](https://github.com/dullroar/reg-driven-los-poc)** — Proof of concept: a loan origination system for a Farm Credit System lender, built from a regulation-driven specification.
 - **[repo-template](https://github.com/dullroar/repo-template)** — Template for creating Ralph-loop amenable repos
 - **[sample_parse](https://github.com/dullroar/sample_parse)** — Learn modern Python through a small library that parses strings into JSON values, Python literals, numbers, and regex patterns.
