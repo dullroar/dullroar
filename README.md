@@ -11,6 +11,7 @@ Here are my repos - enjoy!
 <!-- REPOS:START -->
 - **[agent-context](https://github.com/dullroar/agent-context)** — Lightweight agent-context sharing framework.
 - **[aprende-a-programar-como-un-bicho-raro](https://github.com/dullroar/aprende-a-programar-como-un-bicho-raro)** — ¡Aprende a programar como un bicho raro!
+- **[archive_mcp](https://github.com/dullroar/archive_mcp)** — Local MCP tools for bounded ZIP inspection, selection, extraction and verification
 - **[compliance_poc](https://github.com/dullroar/compliance_poc)** — Fan-out orchestrator for 18 Farm Credit ACA compliance regime agents plus a cross-regime auditor. Supports Anthropic, OpenAI and local Ollama models. Each agent is backed by a spec-derived system prompt.
 - **[debullshitifier](https://github.com/dullroar/debullshitifier)** — A reusable AI prompt that cuts through institutional jargon to reveal concrete actions, evidence gaps, and tradeoffs.
 - **[deterministic-controls](https://github.com/dullroar/deterministic-controls)** — Deterministic controls for AI-assisted repositories
