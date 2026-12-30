@@ -22,12 +22,13 @@ Here are my repos - enjoy!
 - **[ffmpeg_mcp](https://github.com/dullroar/ffmpeg_mcp)** — This MCP server acts as a command gateway for LLMs and a local FFmpeg install for mass conversions of audio and video file formats.
 - **[fuzzy](https://github.com/dullroar/fuzzy)** — Source code repo for "Fuzzy Data Matching With SQL" book.
 - **[fuzzy-examples](https://github.com/dullroar/fuzzy-examples)** — Some of the examples out of the "Fuzzy Data Matching with SQL" book from O'Reilly Media.
-- **[gpx_mcp](https://github.com/dullroar/gpx_mcp)** — FastMCP server for bounded GPX analysis and CSV export
+- **[gpx_mcp](https://github.com/dullroar/gpx_mcp)** — MCP server for bounded GPX analysis and CSV export
 - **[gpx_parser](https://github.com/dullroar/gpx_parser)** — A command-line tool that batch-processes GPX files and summarizes each route's key statistics into a single CSV file.
 - **[learn-programming-the-weird-way](https://github.com/dullroar/learn-programming-the-weird-way)** — Learn Programming the Weird Way!
 - **[llmrc](https://github.com/dullroar/llmrc)** — An "LLMRC" file, inspired by .vimrc and simillar.
 - **[lmdb-fs](https://github.com/dullroar/lmdb-fs)** — The File|Open dialog IS the user interface!
 - **[mad-index](https://github.com/dullroar/mad-index)** — Mutually Assured Disruption Index (MAD) — a proposed weekly measure of stress across interconnected global systems.
+- **[mbox_mcp](https://github.com/dullroar/mbox_mcp)** — Local MCP tools for bounded inspection and selective export of Google Takeout mbox archives
 - **[metadata_driven_gx](https://github.com/dullroar/metadata_driven_gx)** — Sample of how to create Great Expectations (gx) expectation suites from metadata and then run them.
 - **[metadata_mcp](https://github.com/dullroar/metadata_mcp)** — This MCP server reads and writes metadata to a variety of file formats using exiftool, mutagen and other local tools.
 - **[pandoc_mcp](https://github.com/dullroar/pandoc_mcp)** — Convert documents in plain English through an MCP server powered by Pandoc, with built-in batch conversion.
