@@ -11,7 +11,7 @@ Here are my repos - enjoy!
 <!-- REPOS:START -->
 - **[agent-context](https://github.com/dullroar/agent-context)** — Lightweight agent-context sharing framework.
 - **[aprende-a-programar-como-un-bicho-raro](https://github.com/dullroar/aprende-a-programar-como-un-bicho-raro)** — ¡Aprende a programar como un bicho raro!
-- **[archive_mcp](https://github.com/dullroar/archive_mcp)** — Local MCP tools for bounded ZIP inspection, selection, extraction and verification
+- **[archive_mcp](https://github.com/dullroar/archive_mcp)** — Convert local archives, verify ZIP extraction, check file hashes and review saved Blogger pages over MCP.
 - **[compliance_poc](https://github.com/dullroar/compliance_poc)** — Fan-out orchestrator for 18 Farm Credit ACA compliance regime agents plus a cross-regime auditor. Supports Anthropic, OpenAI and local Ollama models. Each agent is backed by a spec-derived system prompt.
 - **[debullshitifier](https://github.com/dullroar/debullshitifier)** — A reusable AI prompt that cuts through institutional jargon to reveal concrete actions, evidence gaps, and tradeoffs.
 - **[deterministic-controls](https://github.com/dullroar/deterministic-controls)** — Deterministic controls for AI-assisted repositories
@@ -19,19 +19,19 @@ Here are my repos - enjoy!
 - **[duckdb-fs](https://github.com/dullroar/duckdb-fs)** — Turn File | Open into a data discovery interface, with queryable folders that work in existing applications and scripts.
 - **[dullroar](https://github.com/dullroar/dullroar)** — My auto-generated GitHub profile, showcasing books, projects, and experiments.
 - **[dullroar_invoicing](https://github.com/dullroar/dullroar_invoicing)** — Local invoicing app with CSV and YAML data, DuckDB queries, PDF invoices, a CLI and a Tkinter GUI.
-- **[ffmpeg_mcp](https://github.com/dullroar/ffmpeg_mcp)** — This MCP server acts as a command gateway for LLMs and a local FFmpeg install for mass conversions of audio and video file formats.
+- **[ffmpeg_mcp](https://github.com/dullroar/ffmpeg_mcp)** — Typed local FFmpeg tools for bounded audio and video probes, conversions, edits and previews.
 - **[fuzzy](https://github.com/dullroar/fuzzy)** — Source code repo for "Fuzzy Data Matching With SQL" book.
 - **[fuzzy-examples](https://github.com/dullroar/fuzzy-examples)** — Some of the examples out of the "Fuzzy Data Matching with SQL" book from O'Reilly Media.
-- **[gpx_mcp](https://github.com/dullroar/gpx_mcp)** — MCP server for bounded GPX analysis and CSV export
+- **[gpx_mcp](https://github.com/dullroar/gpx_mcp)** — Local GPX analysis, CSV exports and private GPX geometry derivatives from GPX or KML.
 - **[gpx_parser](https://github.com/dullroar/gpx_parser)** — A command-line tool that batch-processes GPX files and summarizes each route's key statistics into a single CSV file.
 - **[learn-programming-the-weird-way](https://github.com/dullroar/learn-programming-the-weird-way)** — Learn Programming the Weird Way!
 - **[llmrc](https://github.com/dullroar/llmrc)** — An "LLMRC" file, inspired by .vimrc and simillar.
 - **[lmdb-fs](https://github.com/dullroar/lmdb-fs)** — The File|Open dialog IS the user interface!
 - **[mad-index](https://github.com/dullroar/mad-index)** — Mutually Assured Disruption Index (MAD) — a proposed weekly measure of stress across interconnected global systems.
-- **[mbox_mcp](https://github.com/dullroar/mbox_mcp)** — Local MCP tools for bounded inspection and selective export of Google Takeout mbox archives
+- **[mbox_mcp](https://github.com/dullroar/mbox_mcp)** — Inspect local Takeout mailboxes and EML files and export selected messages, headers and attachments.
 - **[metadata_driven_gx](https://github.com/dullroar/metadata_driven_gx)** — Sample of how to create Great Expectations (gx) expectation suites from metadata and then run them.
-- **[metadata_mcp](https://github.com/dullroar/metadata_mcp)** — This MCP server reads and writes metadata to a variety of file formats using exiftool, mutagen and other local tools.
-- **[pandoc_mcp](https://github.com/dullroar/pandoc_mcp)** — Convert documents in plain English through an MCP server powered by Pandoc, with built-in batch conversion.
+- **[metadata_mcp](https://github.com/dullroar/metadata_mcp)** — Inspect, audit and edit local file metadata, rank files by size and query closed SQLite snapshots over MCP.
+- **[pandoc_mcp](https://github.com/dullroar/pandoc_mcp)** — Convert local documents with Pandoc over MCP, discover archive readers and writers and batch files by name.
 - **[passphrase-deck](https://github.com/dullroar/passphrase-deck)** — Auditable passphrase generator for desktop and phone
 - **[posh-flasher](https://github.com/dullroar/posh-flasher)** — An inspectable Powershell script to flash bootable ISO images to USB drives
 - **[ralph-looper](https://github.com/dullroar/ralph-looper)** — Restartable, cross-agent, worktree-parallel plan runner (Ralph loop) for repos that follow repo-template
@@ -41,6 +41,6 @@ Here are my repos - enjoy!
 - **[repo-template](https://github.com/dullroar/repo-template)** — Template for creating Ralph-loop amenable repos
 - **[sample_parse](https://github.com/dullroar/sample_parse)** — Learn modern Python through a small library that parses strings into JSON values, Python literals, numbers, and regex patterns.
 - **[ten-steps-to-linux-survival](https://github.com/dullroar/ten-steps-to-linux-survival)** — This is my little "Linux and Bash in 10 steps" guide.
-- **[vips_mcp](https://github.com/dullroar/vips_mcp)** — This MCP server acts as a gateway to a local vips image processing install for fast conversion of large amounts of files.
+- **[vips_mcp](https://github.com/dullroar/vips_mcp)** — Typed local image inspection, thumbnail, contact sheet, conversion and TIFF tools using libvips.
 - **[xaml-write-and-run](https://github.com/dullroar/xaml-write-and-run)** — XAML writing and reading XAML.
 <!-- REPOS:END -->
