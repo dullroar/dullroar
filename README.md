@@ -31,6 +31,7 @@ Here are my repos - enjoy!
 - **[mbox_mcp](https://github.com/dullroar/mbox_mcp)** — Inspect local Takeout mailboxes and EML files and export selected messages, headers and attachments.
 - **[metadata_driven_gx](https://github.com/dullroar/metadata_driven_gx)** — Sample of how to create Great Expectations (gx) expectation suites from metadata and then run them.
 - **[metadata_mcp](https://github.com/dullroar/metadata_mcp)** — Inspect, audit and edit local file metadata, rank files by size and query closed SQLite snapshots over MCP.
+- **[orchestrator_mcp](https://github.com/dullroar/orchestrator_mcp)** — Run verified, resumable local workflows across seven independent MCP servers.
 - **[pandoc_mcp](https://github.com/dullroar/pandoc_mcp)** — Convert local documents with Pandoc over MCP, discover archive readers and writers and batch files by name.
 - **[passphrase-deck](https://github.com/dullroar/passphrase-deck)** — Auditable passphrase generator for desktop and phone
 - **[posh-flasher](https://github.com/dullroar/posh-flasher)** — An inspectable Powershell script to flash bootable ISO images to USB drives
